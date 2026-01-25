@@ -84,11 +84,13 @@ Generating Simulation Results
 ```python generate_graph.py```
 Produces results/multi_setpoint_output.png showing temperature progression for multiple setpoints
 
-### Example graph output:
 
-![Sample Output](results/multi_setpoint_output.png)
+## Sample Output
+![HVAC Simulation Output](results/multi_setpoint_output.png)
+
 
 
 ## License
 This project is licensed under the MIT License.
+
 
